@@ -1,0 +1,6 @@
+{
+  "name": "2026年病友赛表彰大会",
+  "description": "2026年病友赛官方颁奖表彰盛典：含开场封面、学校颁奖进行曲背景音乐、获奖者荣耀介绍与获奖感言视频连播，支持导出完整MP4表彰视频。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

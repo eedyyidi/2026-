@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Playfair Display", "Noto Serif SC", Georgia, serif;
+    --font-sans: "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #09090b;
+    color: #f5f2eb;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes curtain-shimmer {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: translateY(-6px) scale(1.03);
+  }
+}
+
+.animate-stage-glow {
+  animation: curtain-shimmer 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-stage-glow {
+    animation: none;
+  }
+}
